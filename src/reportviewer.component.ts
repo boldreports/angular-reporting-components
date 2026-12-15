@@ -38,6 +38,8 @@ export class BoldReportViewerComponent extends BoldReportComponents<any, any> {
 	@Input('customBrandSettings') customBrandSettings_input: any;
 	@Input('enableCrossDomainCookies') enableCrossDomainCookies_input: any;
 	@Input('enableCrossAxisTooltip') enableCrossAxisTooltip_input: any;
+	@Input('logExecutionInfo') logExecutionInfo_input: any;
+	@Input('enableBackgroundExportProcessing') enableBackgroundExportProcessing_input: any;
 	@Input('customBrandSettings.link') customBrandSettings_link_input: any;
 	@Input('customBrandSettings.domain') customBrandSettings_domain_input: any;
 	@Input('customBrandSettings.name') customBrandSettings_name_input: any;
